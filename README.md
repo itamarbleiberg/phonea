@@ -1,14 +1,14 @@
 # Pocket Phone for Minecraft Java 1.21.11
 
-[Download Pocket Phone v1.0.0](https://github.com/itamarbleiberg/phonea/releases/tag/v1.0.0). The release contains two different jars:
+[**Pocket Phone 1.1.0 release**](https://github.com/itamarbleiberg/phonea/releases/tag/v1.1.0) · [**Download both jars and the install guide (.zip)**](https://raw.githubusercontent.com/itamarbleiberg/phonea/refs/tags/v1.1.0/downloads/Pocket-Phone-1.1.0-Minecraft-1.21.11.zip)
 
-| Download | Where it goes |
+| Separate downloads | Where to install |
 | --- | --- |
-| [Fabric client mod](https://raw.githubusercontent.com/itamarbleiberg/phonea/refs/tags/v1.0.0/downloads/pocketphone-fabric-1.21.11-1.0.0.jar) | Every player's `mods/` folder, alongside [Fabric API 0.141.7+1.21.11](https://modrinth.com/mod/fabric-api/version/0.141.7+1.21.11). |
-| [Paper server plugin](https://raw.githubusercontent.com/itamarbleiberg/phonea/refs/tags/v1.0.0/downloads/pocketphone-paper-1.21.11-1.0.0.jar) | The Paper 1.21.11 server's `plugins/` folder. Restart the server after installation. |
+| [Fabric client mod (.jar)](https://raw.githubusercontent.com/itamarbleiberg/phonea/refs/tags/v1.1.0/downloads/pocketphone-fabric-1.21.11-1.1.0.jar) | Every player's Fabric 1.21.11 `mods/` folder, alongside [Fabric API](https://modrinth.com/mod/fabric-api/version/0.141.7+1.21.11). |
+| [Paper server plugin (.jar)](https://raw.githubusercontent.com/itamarbleiberg/phonea/refs/tags/v1.1.0/downloads/pocketphone-paper-1.21.11-1.1.0.jar) | The Paper 1.21.11 server's `plugins/` folder. Restart the server after installation. |
 
-Press **J** to open or close the phone and **K** to switch between compact and centered views. Both shortcuts can be changed in Minecraft's controls. The phone does not occupy an inventory slot. Swipe upward from the phone's bottom handle to leave an app.
+**Upgrading from 1.0.0:** Replace both old jars. The client and server must use the same phone protocol. Existing private messages and photos keep their storage format.
 
-The phone includes Rail Runner, private messages with photos and calls, and a weather and events almanac. For voice calls, install [Simple Voice Chat for Fabric](https://modrinth.com/plugin/simple-voice-chat/version/fabric-1.21.11-2.6.20) on both players' clients and the [matching Bukkit/Paper plugin](https://modrinth.com/plugin/simple-voice-chat/version/bukkit-2.6.20) on the server. Voice Chat is optional for the other phone features.
+Press **J** to open or close the white handset and **K** to center it. The phone occupies no inventory slot. Race through the Lantern Line with your own skin, send photos, import a local wallpaper, and make private voice or in-game FaceTime calls. Calls use [Simple Voice Chat on Fabric](https://modrinth.com/plugin/simple-voice-chat/version/fabric-1.21.11-2.6.20) and [on Paper](https://modrinth.com/plugin/simple-voice-chat/version/bukkit-2.6.20); the other apps work without it.
 
-Operators can publish an announcement with `/phoneevent update <message>` or schedule an event with `/phoneevent add YYYY-MM-DDTHH:MMZ <title>` (UTC).
+[Installation guide and controls](https://github.com/itamarbleiberg/phonea/blob/v1.1.0/downloads/Pocket-Phone-1.1.0-Guide.md) · [Visual preview (not an in-game screenshot)](https://raw.githubusercontent.com/itamarbleiberg/phonea/refs/tags/v1.1.0/downloads/Pocket-Phone-1.1.0-preview.png) · [Previous release: 1.0.0](https://github.com/itamarbleiberg/phonea/releases/tag/v1.0.0)
