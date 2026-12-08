@@ -4,8 +4,8 @@
 
 | Download | Where it goes |
 | --- | --- |
-| [Fabric client mod](https://github.com/itamarbleiberg/phonea/releases/download/v1.0.0/pocketphone-fabric-1.21.11-1.0.0.jar) | Every player's `mods/` folder, alongside [Fabric API 0.141.7+1.21.11](https://modrinth.com/mod/fabric-api/version/0.141.7+1.21.11). |
-| [Paper server plugin](https://github.com/itamarbleiberg/phonea/releases/download/v1.0.0/pocketphone-paper-1.21.11-1.0.0.jar) | The Paper 1.21.11 server's `plugins/` folder. Restart the server after installation. |
+| [Fabric client mod](https://raw.githubusercontent.com/itamarbleiberg/phonea/refs/tags/v1.0.0/downloads/pocketphone-fabric-1.21.11-1.0.0.jar) | Every player's `mods/` folder, alongside [Fabric API 0.141.7+1.21.11](https://modrinth.com/mod/fabric-api/version/0.141.7+1.21.11). |
+| [Paper server plugin](https://raw.githubusercontent.com/itamarbleiberg/phonea/refs/tags/v1.0.0/downloads/pocketphone-paper-1.21.11-1.0.0.jar) | The Paper 1.21.11 server's `plugins/` folder. Restart the server after installation. |
 
 Press **J** to open or close the phone and **K** to switch between compact and centered views. Both shortcuts can be changed in Minecraft's controls. The phone does not occupy an inventory slot. Swipe upward from the phone's bottom handle to leave an app.
 
